@@ -1,0 +1,5 @@
+新建 GitHub 仓库，目录结构只需两个文件：
+│
+├── api/
+│   └── track.js     ← 下载的 track.js
+└── vercel.json      ← 下载的 vercel.json
